@@ -1,9 +1,9 @@
 cask "twoody" do
   arch arm: "-arm64"
 
-  version "0.13.124"
-  sha256 arm:   "8a01d9aa7a9cb1d22cdb43fab36bb7b0d231400cd05d9a61ca49c7fbfe3ffbf0",
-         intel: "bd355f56890125d127fd4c572d881bb6ac9258c31faa596f0fdeba041666d573"
+  version "0.13.125"
+  sha256 arm:   "da5b418f72e6f110753873687807840e12adda799ac945f5508fa9e8cd3d13ee",
+         intel: "e3f60b34c4a7a02cf4ef404dd1113fd81868b6763599bd65ec7c4fd911884e9d"
 
   url "https://downloads.twoody.com/desktop/Twoody-#{version}#{arch}.dmg"
   name "Twoody"
