@@ -1,8 +1,8 @@
 class Twoody < Formula
   desc "Run your computer's AI models from the terminal, with an OpenAI-compatible local API"
   homepage "https://twoody.com"
-  url "https://registry.npmjs.org/twoody/-/twoody-0.2.0.tgz"
-  sha256 "4b6ed85e61f911f521490e70088461ac29db2009a408a78065e26645571ffdbc"
+  url "https://registry.npmjs.org/twoody/-/twoody-0.2.1.tgz"
+  sha256 "214818716cdebb8eeb78b8f5cf38249f1bbc41178798096f1adc3b48b66e7b46"
   license :cannot_represent
 
   depends_on "node"
